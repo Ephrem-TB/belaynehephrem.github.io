@@ -1,10 +1,10 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Ephrem Belayneh | Healthcare Information Systems & Data Analytics</title>
 
 <style>
@@ -12,246 +12,225 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
-}
-
-html {
     scroll-behavior: smooth;
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    background: #f5f7fa;
-    color: #333;
+    font-family: Arial, sans-serif;
     line-height: 1.6;
+    color: #263445;
+    background: #f5f8fc;
 }
 
-/* Navigation */
-nav {
+header {
     background: #102a43;
+    color: white;
+    padding: 18px 8%;
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
+    align-items: center;
     flex-wrap: wrap;
-    padding: 18px 10px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    font-weight: bold;
-    margin: 6px 14px;
+    margin-left: 20px;
+    font-size: 14px;
 }
 
 nav a:hover {
-    color: #55d6d2;
+    color: #58c4c4;
 }
 
-/* Homepage hero section */
 .hero {
-    background:
-        linear-gradient(rgba(16,42,67,0.72), rgba(16,42,67,0.78)),
-        url('images/EHR%20Healthcare%20Analytics%20Portrait%20Banner%20(1).png') center/cover no-repeat;
-    color: white;
-    min-height: 570px;
-    padding: 65px 6%;
+    min-height: 510px;
+    padding: 65px 8%;
     display: flex;
     align-items: center;
-}
-
-.hero-container {
-    max-width: 1250px;
-    margin: auto;
-    width: 100%;
-    display: grid;
-    grid-template-columns: 1.2fr 0.8fr;
-    align-items: center;
+    justify-content: space-between;
     gap: 45px;
+    background:
+        linear-gradient(rgba(16,42,67,0.78), rgba(16,42,67,0.82)),
+        url('images/healthcare-office.png') center/cover no-repeat;
+    color: white;
 }
 
-.hero-text .welcome-label {
-    color: #55d6d2;
-    font-size: 15px;
-    font-weight: bold;
-    letter-spacing: 2px;
+.hero-text {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 42px;
     margin-bottom: 12px;
 }
 
-.hero-text h1 {
-    font-size: 46px;
-    line-height: 1.2;
-    margin-bottom: 12px;
-}
-
-.hero-text h2 {
-    color: #55d6d2;
+.hero h2 {
     font-size: 25px;
-    margin-bottom: 20px;
-}
-
-.hero-text p {
-    font-size: 17px;
-    margin-bottom: 17px;
-    color: #e5edf5;
-}
-
-.hero-text .location {
-    font-size: 15px;
-    color: #c5d5e5;
-    margin-top: 18px;
-}
-
-/* Smaller professional portrait */
-.hero-image {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.hero-image img {
-    width: 100%;
-    max-width: 380px;
-    height: 330px;
-    object-fit: cover;
-    object-position: center;
-    display: block;
-    margin: auto;
-    border-radius: 14px;
-    border: 4px solid rgba(255,255,255,0.85);
-    box-shadow: 0 12px 35px rgba(0,0,0,0.25);
-}
-
-.project-button {
-    display: inline-block;
-    background: #55d6d2;
-    color: #102a43;
-    padding: 13px 25px;
-    margin-top: 12px;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-.project-button:hover {
-    background: white;
-}
-
-/* Areas of interest */
-.interests {
-    max-width: 1150px;
-    margin: 55px auto;
-    padding: 0 25px;
-    text-align: center;
-}
-
-.interests h2 {
-    color: #17365d;
-    font-size: 30px;
-    margin-bottom: 30px;
-}
-
-.interest-grid {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 18px;
-}
-
-.interest-item {
-    background: white;
-    padding: 25px 12px;
-    border-radius: 10px;
-    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
-    transition: transform 0.2s ease;
-}
-
-.interest-item:hover {
-    transform: translateY(-5px);
-}
-
-.interest-item .symbol {
-    font-size: 32px;
-    margin-bottom: 8px;
-}
-
-.interest-item h3 {
-    color: #17365d;
-    font-size: 16px;
-}
-
-/* Portfolio introduction */
-.about-preview {
-    max-width: 950px;
-    margin: 65px auto;
-    padding: 0 25px;
-    text-align: center;
-}
-
-.about-preview h2 {
-    color: #17365d;
-    font-size: 30px;
+    color: #65d6d6;
     margin-bottom: 18px;
 }
 
-.about-preview p {
+.hero p {
     font-size: 17px;
     margin-bottom: 15px;
 }
 
-/* Footer */
+.hero-photo {
+    flex: 0 0 270px;
+    text-align: center;
+}
+
+.hero-photo img {
+    width: 250px;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 4px solid white;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+.btn {
+    display: inline-block;
+    background: #18a6a6;
+    color: white;
+    padding: 11px 24px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #128888;
+}
+
+section {
+    padding: 65px 8%;
+}
+
+section h2 {
+    color: #102a43;
+    font-size: 29px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 950px;
+    margin: auto;
+    font-size: 17px;
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 14px rgba(0,0,0,0.07);
+}
+
+.card h3 {
+    color: #087f8c;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 15px;
+}
+
+.light {
+    background: #eaf2f8;
+}
+
+.education-list {
+    max-width: 850px;
+    margin: auto;
+}
+
+.education-item {
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-left: 5px solid #18a6a6;
+    border-radius: 5px;
+}
+
+.project-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 14px rgba(0,0,0,0.07);
+}
+
+.project-card h3 {
+    color: #087f8c;
+    margin-bottom: 10px;
+}
+
+.contact {
+    text-align: center;
+}
+
 footer {
     background: #102a43;
     color: white;
     text-align: center;
-    padding: 25px;
-    margin-top: 70px;
+    padding: 22px;
+    font-size: 14px;
 }
 
-/* Tablet responsive design */
-@media (max-width: 850px) {
-    .hero-container {
-        grid-template-columns: 1fr;
+@media (max-width: 768px) {
+    header {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav {
         text-align: center;
     }
 
-    .hero-image {
-        max-width: 380px;
-        margin: auto;
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
     }
 
-    .hero-image img {
-        max-width: 300px;
-        height: 290px;
-    }
-
-    .interest-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-/* Mobile responsive design */
-@media (max-width: 600px) {
     .hero {
-        padding: 50px 22px;
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 45px 6%;
     }
 
-    .hero-text h1 {
-        font-size: 36px;
+    .hero h1 {
+        font-size: 32px;
     }
 
-    .hero-text h2 {
+    .hero h2 {
         font-size: 21px;
     }
 
-    .hero-image img {
-        max-width: 250px;
-        height: 250px;
+    .hero-photo {
+        flex: none;
     }
 
-    .interest-grid {
-        grid-template-columns: 1fr 1fr;
+    .hero-photo img {
+        width: 210px;
+        height: 225px;
     }
 
-    nav a {
-        margin: 6px 9px;
-        font-size: 14px;
+    section {
+        padding: 45px 6%;
     }
 }
 </style>
@@ -259,136 +238,184 @@ footer {
 
 <body>
 
-<!-- Navigation -->
-<nav>
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="skills.html">Skills</a>
-    <a href="education.html">Education</a>
-    <a href="projects.html">Projects</a>
-    <a href="resume.html">Resume</a>
-    <a href="contact.html">Contact</a>
-</nav>
+<header>
+    <div class="logo">Ephrem Belayneh</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
 
-<!-- Homepage introduction -->
-<section class="hero">
+<section class="hero" id="home">
+    <div class="hero-text">
+        <h1>Hello, I'm Ephrem Belayneh</h1>
+        <h2>Healthcare Information Systems & Data Analytics</h2>
 
-    <div class="hero-container">
+        <p>
+            My background combines Computer Information Systems,
+            Economics, and data analytics, supported by professional
+            experience across healthcare, electricity, energy, and
+            development sectors.
+        </p>
 
-        <div class="hero-text">
+        <p>
+            I am particularly interested in Electronic Health Records
+            (EHR/EMR), healthcare information management, and using
+            data analytics to support better healthcare decisions.
+        </p>
 
-            <div class="welcome-label">
-                WELCOME TO MY PROFESSIONAL PORTFOLIO
-            </div>
-
-            <h1>Ephrem Belayneh</h1>
-
-            <h2>Healthcare Information Systems & Data Analytics</h2>
-
-            <p>
-                With a background in Computer Information Systems
-                and Economics, I bring together technology,
-                information management, and data analytics,
-                supported by experience across healthcare,
-                electricity, energy, and development sectors.
-            </p>
-
-            <p>
-                My primary interests include Electronic Health
-                Records (EHR/EMR), healthcare information
-                management, and transforming data into meaningful
-                insights that support better healthcare decisions.
-            </p>
-
-            <a href="projects.html" class="project-button">
-                Explore My Projects →
-            </a>
-
-            <p class="location">
-                📍 Lawrenceville, Georgia, USA
-            </p>
-
-        </div>
-
-        <!-- Professional portrait -->
-        <div class="hero-image">
-            <img
-                src="images/profile.jpg"
-                alt="Professional portrait of Ephrem Belayneh">
-        </div>
-
+        <a href="#projects" class="btn">Explore My Work</a>
     </div>
 
+    <div class="hero-photo">
+        <img src="images/EphremNewPhoto1.jpg"
+             alt="Ephrem Belayneh professional portrait">
+    </div>
 </section>
 
-<!-- Professional interests -->
-<section class="interests">
+<section id="about">
+    <h2>About Me</h2>
+    <div class="about-content">
+        <p>
+            I am an information systems and data analytics professional
+            with multidisciplinary academic and professional experience.
+            My education in Computer Information Systems, Economics,
+            and Development Studies has given me a broad perspective
+            on technology, information, and organizational performance.
+        </p>
+        <br>
+        <p>
+            I am developing my focus in healthcare information systems,
+            particularly electronic health records, medical records
+            management, healthcare data quality, and data analytics.
+            I enjoy transforming information into useful insights
+            that support effective planning and decision-making.
+        </p>
+    </div>
+</section>
 
-    <h2>Areas of Interest & Expertise</h2>
+<section class="light" id="skills">
+    <h2>Areas of Interest & Skills</h2>
 
-    <div class="interest-grid">
-
-        <div class="interest-item">
-            <div class="symbol">🏥</div>
-            <h3>Healthcare</h3>
+    <div class="cards">
+        <div class="card">
+            <h3>Healthcare Information Systems</h3>
+            <p>
+                Electronic Health Records (EHR/EMR), medical records
+                management, healthcare information management,
+                HIPAA awareness, and data quality.
+            </p>
         </div>
 
-        <div class="interest-item">
-            <div class="symbol">📋</div>
-            <h3>EHR / EMR</h3>
-        </div>
-
-        <div class="interest-item">
-            <div class="symbol">📊</div>
+        <div class="card">
             <h3>Data Analytics</h3>
+            <p>
+                Excel, SQL, Python, Tableau, data cleaning,
+                data visualization, reporting, and analytical thinking.
+            </p>
         </div>
 
-        <div class="interest-item">
-            <div class="symbol">⚡</div>
-            <h3>Energy & Electricity</h3>
-        </div>
-
-        <div class="interest-item">
-            <div class="symbol">💻</div>
+        <div class="card">
             <h3>Information Systems</h3>
+            <p>
+                Information management, documentation,
+                computer systems, reporting, and process improvement.
+            </p>
         </div>
 
+        <div class="card">
+            <h3>Project & Energy Experience</h3>
+            <p>
+                Project documentation, planning, procurement,
+                electricity-sector experience, and development projects.
+            </p>
+        </div>
     </div>
-
 </section>
 
-<!-- Portfolio overview -->
-<section class="about-preview">
+<section id="education">
+    <h2>Education & Certifications</h2>
 
-    <h2>Turning Information into Insights</h2>
+    <div class="education-list">
+        <div class="education-item">
+            <h3>Master's Degree in Development Studies</h3>
+        </div>
 
-    <p>
-        My professional journey spans healthcare information,
-        electricity, energy, and development projects.
-        Across these sectors, I have worked with information,
-        technology, planning, and data to support effective
-        organizational decisions.
-    </p>
+        <div class="education-item">
+            <h3>Bachelor of Science in Computer Information Systems</h3>
+        </div>
 
-    <p>
-        This portfolio showcases my education, professional
-        experience, technical skills, and practical projects,
-        with a growing focus on healthcare information systems
-        and data analytics.
-    </p>
+        <div class="education-item">
+            <h3>Bachelor's Degree in Economics</h3>
+        </div>
 
+        <div class="education-item">
+            <h3>Electronic Health Records Management</h3>
+            <p>Gwinnett Technical College</p>
+        </div>
+
+        <div class="education-item">
+            <h3>Google Data Analytics Professional Certificate</h3>
+        </div>
+    </div>
 </section>
 
-<!-- Footer -->
+<section class="light" id="projects">
+    <h2>Projects & Portfolio</h2>
+
+    <div class="cards">
+        <div class="project-card">
+            <h3>Patient Medical Records Management Dashboard</h3>
+            <p>
+                A healthcare analytics project exploring patient
+                records, data completeness, record status, and
+                information management using Excel and Tableau.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Healthcare Data Analytics</h3>
+            <p>
+                Data analysis and visualization projects focused
+                on healthcare information, trends, and
+                decision-support insights.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Energy & Development Data</h3>
+            <p>
+                Applying data analysis and information management
+                skills to electricity, energy, and development-sector
+                topics.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>
+        I welcome opportunities to connect, collaborate,
+        and contribute to healthcare information systems
+        and data analytics projects.
+    </p>
+    <p>
+        Lawrenceville, Georgia, USA
+    </p>
+</section>
+
 <footer>
-    <p>
-        © 2026 Ephrem Belayneh |
-        Healthcare Information Systems & Data Analytics
-    </p>
+    <p>© 2026 Ephrem Belayneh | Healthcare Information Systems & Data Analytics</p>
 </footer>
 
 </body>
 </html>
+
 
 
 
