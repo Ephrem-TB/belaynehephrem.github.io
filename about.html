@@ -1,275 +1,501 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
 
-    <meta charset="UTF-8">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Me | Ephrem Belayneh</title>
 
-    <title>About | Ephrem Belayneh</title>
+<style>
 
-    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f8fc;
+    color: #263445;
+    line-height: 1.6;
+}
 
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            background: #f5f7fa;
-            color: #333;
-            line-height: 1.6;
-        }
+/* NAVIGATION - SAME AS HOME PAGE */
 
-        header {
-            background: #17365d;
-            color: white;
-            text-align: center;
-            padding: 70px 20px;
-        }
+header {
+    background: #102a43;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
 
-        header h1 {
-            font-size: 42px;
-            margin-bottom: 12px;
-        }
+.logo {
+    color: white;
+    font-size: 21px;
+    font-weight: bold;
+    text-decoration: none;
+}
 
-        header p {
-            font-size: 20px;
-        }
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 23px;
+}
 
-        nav {
-            background: #102a43;
-            text-align: center;
-            padding: 18px 10px;
-        }
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            font-weight: bold;
-            margin: 0 14px;
-        }
+nav a:hover,
+nav a.active {
+    color: #55c2b5;
+}
 
-        nav a:hover {
-            text-decoration: underline;
-        }
+/* PAGE INTRODUCTION */
 
-        .container {
-            max-width: 950px;
-            margin: 50px auto;
-            padding: 0 25px;
-        }
+.page-intro {
+    max-width: 1250px;
+    margin: auto;
+    padding: 65px 10% 35px;
+}
 
-        section {
-            background: white;
-            padding: 35px;
-            margin-bottom: 30px;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-        }
+.welcome {
+    color: #16877d;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
 
-        section h2 {
-            color: #17365d;
-            font-size: 28px;
-            margin-bottom: 18px;
-        }
+.page-intro h1 {
+    color: #102a43;
+    font-size: clamp(36px, 5vw, 48px);
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
 
-        section p {
-            font-size: 17px;
-            margin-bottom: 16px;
-        }
+.page-intro h2 {
+    color: #16877d;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
 
-        ul {
-            margin-left: 25px;
-        }
+.page-intro p {
+    color: #536477;
+    font-size: 16px;
+    max-width: 850px;
+}
 
-        li {
-            font-size: 17px;
-            margin-bottom: 10px;
-        }
+/* MAIN CONTENT */
 
-        footer {
-            background: #102a43;
-            color: white;
-            text-align: center;
-            padding: 25px;
-            margin-top: 60px;
-        }
+.container {
+    max-width: 1250px;
+    margin: auto;
+    padding: 20px 10% 55px;
+}
 
-        @media (max-width: 600px) {
+section {
+    background: white;
+    padding: 30px;
+    margin-bottom: 24px;
+    border-radius: 10px;
+    border-left: 4px solid #16877d;
+    box-shadow: 0 4px 15px rgba(16,42,67,0.05);
+}
 
-            header {
-                padding: 55px 20px;
-            }
+section h2 {
+    color: #102a43;
+    font-size: 23px;
+    margin-bottom: 16px;
+}
 
-            header h1 {
-                font-size: 34px;
-            }
+section p {
+    color: #536477;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
 
-            header p {
-                font-size: 17px;
-            }
+section p:last-child {
+    margin-bottom: 0;
+}
 
-            nav a {
-                display: inline-block;
-                margin: 6px 8px;
-            }
+/* LIST */
 
-            section {
-                padding: 25px;
-            }
+ul {
+    margin: 12px 0 0 25px;
+}
 
-        }
+li {
+    color: #536477;
+    font-size: 16px;
+    margin-bottom: 10px;
+    padding-left: 5px;
+}
 
-    </style>
+li::marker {
+    color: #16877d;
+}
+
+/* PROFESSIONAL DIRECTION CARDS */
+
+.direction-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.direction-card {
+    background: #f5f8fc;
+    padding: 20px;
+    border-radius: 8px;
+    border-bottom: 3px solid #16877d;
+}
+
+.direction-card h3 {
+    color: #102a43;
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.direction-card p {
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+/* BUTTONS */
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 28px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: #16877d;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #10685f;
+}
+
+.btn-secondary {
+    border: 2px solid #16877d;
+    color: #16877d;
+}
+
+.btn-secondary:hover {
+    background: #16877d;
+    color: white;
+}
+
+/* FOOTER - SAME AS HOME PAGE */
+
+footer {
+    background: #102a43;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 850px) {
+
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .page-intro {
+        text-align: center;
+        padding: 45px 7% 25px;
+    }
+
+    .container {
+        padding: 20px 7% 40px;
+    }
+
+    .direction-grid {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 25px;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+
+}
+
+</style>
 
 </head>
 
-
 <body>
 
+<!-- NAVIGATION -->
 
 <header>
 
-    <h1>About Me</h1>
+    <a href="index.html" class="logo">
+        Ephrem Belayneh
+    </a>
 
-    <p>
-        Data Analytics | Healthcare Data | Information Systems
-    </p>
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="about.html" class="active">About</a>
+
+        <a href="skills.html">Skills</a>
+
+        <a href="education.html">Education</a>
+
+        <a href="projects.html">Projects</a>
+
+        <a href="resume.html">Resume</a>
+
+        <a href="contact.html">Contact</a>
+
+    </nav>
 
 </header>
 
+<main>
 
-<nav>
+<!-- PAGE INTRODUCTION -->
 
-    <a href="index.html">Home</a>
+<div class="page-intro">
 
-    <a href="about.html">About</a>
+    <div class="welcome">
+        GET TO KNOW ME
+    </div>
 
-    <a href="skills.html">Skills</a>
+    <h1>About Me</h1>
 
-    <a href="education.html">Education</a>
+    <h2>
+        Information Systems | Data Analytics | Healthcare Information Management
+    </h2>
 
-    <a href="projects.html">Projects</a>
+    <p>
+        My academic and professional journey brings together
+        Computer Information Systems, Economics, and Development Studies.
+        I have developed experience in information management,
+        data analysis, reporting, project documentation, and
+        organizational coordination across different sectors.
+    </p>
 
-    <a href="resume.html">Resume</a>
+</div>
 
-    <a href="contact.html">Contact</a>
-
-</nav>
-
+<!-- MAIN CONTENT -->
 
 <div class="container">
 
+    <!-- PROFESSIONAL BACKGROUND -->
 
-   
     <section>
 
         <h2>Professional Background</h2>
 
         <p>
-            My professional experience includes project coordination,
-            operational planning, information systems, data management,
+            My professional experience spans information systems,
+            project coordination, operational planning, data management,
             procurement coordination, and organizational support.
         </p>
 
         <p>
-            I have coordinated projects involving people, resources,
-            documentation, meetings, workshops, information technology
-            equipment, and administrative processes.
+            I have contributed to projects involving international
+            development organizations, including the World Bank
+            and African Development Bank. My responsibilities
+            included project documentation, reporting, information
+            technology coordination, procurement support, meetings,
+            and workshops.
         </p>
 
         <p>
-            These experiences have strengthened my ability to organize
-            information, coordinate activities, maintain records, work
-            with data, and support operational processes.
+            These experiences have strengthened my ability to
+            organize information, coordinate activities, maintain
+            records, analyze data, and support organizational
+            and operational processes.
         </p>
 
     </section>
 
+    <!-- DATA ANALYTICS -->
 
     <section>
 
-        <h2>Data Analytics Focus</h2>
+        <h2>Data Analytics</h2>
 
         <p>
-            I am building a portfolio of practical data analytics projects
-            using tools and techniques such as Excel, SQL, Tableau,
-            data cleaning, data analysis, and data visualization.
+            I have a strong interest in using data to understand
+            trends, evaluate performance, identify patterns,
+            and support evidence-based decision-making.
         </p>
 
         <p>
-            My portfolio projects are designed to demonstrate how data
-            can be organized, analyzed, visualized, and used to support
-            practical decisions.
+            My data analytics background includes the Google
+            Data Analytics Professional Certificate and practical
+            learning in Excel, SQL, Tableau, data cleaning,
+            data analysis, and visualization.
+        </p>
+
+        <p>
+            I am developing practical portfolio projects that
+            demonstrate how data can be transformed into
+            meaningful insights across healthcare, energy,
+            and other sectors.
         </p>
 
     </section>
 
+    <!-- HEALTHCARE INFORMATION MANAGEMENT -->
 
     <section>
 
-        <h2>Healthcare Data Focus</h2>
+        <h2>Healthcare Information Management</h2>
 
         <p>
-            I am also developing knowledge in healthcare information
-            systems, electronic health records, healthcare data, and
-            health information management.
+            I am developing my professional career in healthcare
+            information management, with a particular interest
+            in Electronic Health Records (EHR), medical records,
+            healthcare documentation, and data quality.
         </p>
 
         <p>
-            My goal is to combine my information systems and data
-            analytics background with healthcare-related data and
-            information management.
+            I have completed the Electronic Health Records
+            Management certificate course at Gwinnett Technical
+            College, strengthening my understanding of EHR
+            workflows, healthcare terminology, medical records,
+            HIPAA, and healthcare information processes.
+        </p>
+
+        <p>
+            My goal is to combine my Computer Information Systems
+            education and data analytics skills with healthcare
+            information management to contribute to accurate,
+            reliable, and efficient healthcare information systems.
         </p>
 
     </section>
 
+    <!-- CURRENT PROFESSIONAL DIRECTION -->
 
     <section>
 
         <h2>Current Professional Direction</h2>
 
         <p>
-            I am interested in opportunities where I can use my
-            information systems, data, organizational, and project
-            coordination skills in practical environments.
+            My current professional focus is on applying my
+            information systems and analytical background
+            to healthcare and data-driven environments.
         </p>
 
-        <ul>
+        <div class="direction-grid">
 
-            <li>Data entry and data management</li>
+            <div class="direction-card">
 
-            <li>Document and records management</li>
+                <h3>Healthcare Information Systems</h3>
 
-            <li>Healthcare data and information systems</li>
+                <p>
+                    Electronic Health Records, medical records,
+                    documentation, and information quality.
+                </p>
 
-            <li>Electronic health records</li>
+            </div>
 
-            <li>Data analytics and visualization</li>
+            <div class="direction-card">
 
-            <li>Project and operational coordination</li>
+                <h3>Healthcare Data Analytics</h3>
 
-        </ul>
+                <p>
+                    Healthcare data analysis, reporting,
+                    visualization, and performance monitoring.
+                </p>
+
+            </div>
+
+            <div class="direction-card">
+
+                <h3>Data Management</h3>
+
+                <p>
+                    Data entry, data quality, document management,
+                    and information organization.
+                </p>
+
+            </div>
+
+            <div class="direction-card">
+
+                <h3>Information Systems</h3>
+
+                <p>
+                    Digital systems, process improvement,
+                    information management, and reporting.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="buttons">
+
+            <a href="skills.html" class="btn btn-primary">
+                Explore My Skills
+            </a>
+
+            <a href="projects.html" class="btn btn-secondary">
+                View My Projects
+            </a>
+
+        </div>
 
     </section>
 
-
 </div>
 
+</main>
+
+<!-- FOOTER -->
 
 <footer>
 
     <p>
-        © 2026 Ephrem Belayneh | Data Analytics Portfolio
+        © 2026 Ephrem Belayneh | Professional Portfolio
     </p>
 
 </footer>
 
-
 </body>
-
 </html>
+
