@@ -1,220 +1,363 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
 
-    <meta charset="UTF-8">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skills | Ephrem Belayneh</title>
 
-    <title>Skills | Ephrem Belayneh</title>
+<style>
 
-    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f8fc;
+    color: #263445;
+    line-height: 1.6;
+}
 
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            background: #f5f7fa;
-            color: #333;
-            line-height: 1.6;
-        }
+/* NAVIGATION - SAME AS HOME PAGE */
 
-        header {
-            background: #17365d;
-            color: white;
-            text-align: center;
-            padding: 70px 20px;
-        }
+header {
+    background: #102a43;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
 
-        header h1 {
-            font-size: 42px;
-            margin-bottom: 12px;
-        }
+.logo {
+    color: white;
+    font-size: 21px;
+    font-weight: bold;
+    text-decoration: none;
+}
 
-        header p {
-            font-size: 20px;
-        }
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 23px;
+}
 
-        nav {
-            background: #102a43;
-            text-align: center;
-            padding: 18px 10px;
-        }
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            font-weight: bold;
-            margin: 0 14px;
-        }
+nav a:hover,
+nav a.active {
+    color: #55c2b5;
+}
 
-        nav a:hover {
-            text-decoration: underline;
-        }
+/* PAGE INTRODUCTION */
 
-        .container {
-            max-width: 1000px;
-            margin: 50px auto;
-            padding: 0 25px;
-        }
+.page-intro {
+    max-width: 1250px;
+    margin: auto;
+    padding: 65px 10% 35px;
+}
 
-        .intro {
-            background: white;
-            padding: 30px;
-            margin-bottom: 30px;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-            text-align: center;
-        }
+.welcome {
+    color: #16877d;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
 
-        .intro h2 {
-            color: #17365d;
-            font-size: 28px;
-            margin-bottom: 15px;
-        }
+.page-intro h1 {
+    color: #102a43;
+    font-size: clamp(36px, 5vw, 48px);
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
 
-        .intro p {
-            font-size: 17px;
-        }
+.page-intro h2 {
+    color: #16877d;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
 
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 25px;
-        }
+.page-intro p {
+    color: #536477;
+    font-size: 16px;
+    max-width: 850px;
+}
 
-        .skill-box {
-            background: white;
-            padding: 30px;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-        }
+/* MAIN CONTAINER */
 
-        .skill-box h2 {
-            color: #17365d;
-            font-size: 24px;
-            margin-bottom: 18px;
-        }
+.container {
+    max-width: 1250px;
+    margin: auto;
+    padding: 20px 10% 55px;
+}
 
-        .skill-box ul {
-            margin-left: 22px;
-        }
+/* SKILLS INTRODUCTION */
 
-        .skill-box li {
-            font-size: 17px;
-            margin-bottom: 10px;
-        }
+.intro {
+    background: white;
+    padding: 30px;
+    margin-bottom: 28px;
+    border-radius: 10px;
+    border-left: 4px solid #16877d;
+    box-shadow: 0 4px 15px rgba(16,42,67,0.05);
+}
 
-        .developing {
-            margin-top: 25px;
-            background: #eef3f8;
-            padding: 20px;
-            border-radius: 6px;
-        }
+.intro h2 {
+    color: #102a43;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
 
-        .developing h3 {
-            color: #17365d;
-            margin-bottom: 10px;
-        }
+.intro p {
+    color: #536477;
+    font-size: 16px;
+}
 
-        footer {
-            background: #102a43;
-            color: white;
-            text-align: center;
-            padding: 25px;
-            margin-top: 60px;
-        }
+/* SKILLS GRID */
 
-        @media (max-width: 700px) {
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
 
-            header {
-                padding: 55px 20px;
-            }
+.skill-box {
+    background: white;
+    padding: 28px;
+    border-radius: 10px;
+    border-bottom: 3px solid #16877d;
+    box-shadow: 0 4px 15px rgba(16,42,67,0.05);
+    transition: 0.3s;
+}
 
-            header h1 {
-                font-size: 34px;
-            }
+.skill-box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(16,42,67,0.08);
+}
 
-            header p {
-                font-size: 17px;
-            }
+.skill-box h2 {
+    color: #102a43;
+    font-size: 21px;
+    margin-bottom: 18px;
+}
 
-            nav a {
-                display: inline-block;
-                margin: 6px 8px;
-            }
+.skill-box ul {
+    margin-left: 22px;
+}
 
-            .skills-grid {
-                grid-template-columns: 1fr;
-            }
+.skill-box li {
+    color: #536477;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
 
-            .skill-box {
-                padding: 25px;
-            }
+.skill-box li::marker {
+    color: #16877d;
+}
 
-        }
+/* DEVELOPING SKILLS */
 
-    </style>
+.developing {
+    margin-top: 28px;
+    background: #eaf3f5;
+    padding: 28px;
+    border-radius: 10px;
+    border-left: 4px solid #16877d;
+}
+
+.developing h2 {
+    color: #102a43;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.developing p {
+    color: #536477;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+/* BUTTONS */
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 28px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: #16877d;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #10685f;
+}
+
+.btn-secondary {
+    border: 2px solid #16877d;
+    color: #16877d;
+}
+
+.btn-secondary:hover {
+    background: #16877d;
+    color: white;
+}
+
+/* FOOTER */
+
+footer {
+    background: #102a43;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 850px) {
+
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .page-intro {
+        text-align: center;
+        padding: 45px 7% 25px;
+    }
+
+    .container {
+        padding: 20px 7% 40px;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skill-box {
+        padding: 25px;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+
+}
+
+</style>
 
 </head>
 
-
 <body>
 
+<!-- NAVIGATION -->
 
 <header>
 
-    <h1>My Skills</h1>
+    <a href="index.html" class="logo">
+        Ephrem Belayneh
+    </a>
 
-    <p>
-        Data Analytics | Healthcare Data | Information Systems
-    </p>
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="about.html">About</a>
+
+        <a href="skills.html" class="active">Skills</a>
+
+        <a href="education.html">Education</a>
+
+        <a href="projects.html">Projects</a>
+
+        <a href="resume.html">Resume</a>
+
+        <a href="contact.html">Contact</a>
+
+    </nav>
 
 </header>
 
+<main>
 
-<nav>
+<!-- PAGE INTRODUCTION -->
 
-    <a href="index.html">Home</a>
+<div class="page-intro">
 
-    <a href="about.html">About</a>
+    <div class="welcome">
+        MY PROFESSIONAL CAPABILITIES
+    </div>
 
-    <a href="skills.html">Skills</a>
+    <h1>My Skills</h1>
 
-    <a href="education.html">Education</a>
+    <h2>
+        Data Analytics | Healthcare Information | Information Systems
+    </h2>
 
-    <a href="projects.html">Projects</a>
+    <p>
+        My professional skills combine information systems,
+        data management, analytical capabilities, documentation,
+        and project coordination. I am continuously expanding
+        my technical knowledge in healthcare information
+        management and data analytics.
+    </p>
 
-    <a href="resume.html">Resume</a>
-
-    <a href="contact.html">Contact</a>
-
-</nav>
-
+</div>
 
 <div class="container">
 
+    <!-- SKILLS OVERVIEW -->
 
     <div class="intro">
 
         <h2>Professional Skills</h2>
 
         <p>
-            My skills combine information systems, data management,
-            administrative operations, project coordination, and
-            developing data analytics and healthcare information skills.
+            My multidisciplinary education and professional
+            experience have equipped me with skills in
+            information management, data analysis, reporting,
+            operational coordination, and digital documentation.
+            These capabilities support my professional focus
+            on healthcare information systems and analytics.
         </p>
 
     </div>
 
+    <!-- SKILL CATEGORIES -->
 
     <div class="skills-grid">
 
+        <!-- DATA AND ANALYTICS -->
 
         <div class="skill-box">
 
@@ -224,22 +367,23 @@
 
                 <li>Microsoft Excel</li>
 
-                <li>Data Entry</li>
+                <li>Data Entry and Data Management</li>
 
-                <li>Data Management</li>
+                <li>Data Cleaning and Organization</li>
 
-                <li>Data Cleaning</li>
-
-                <li>Data Analysis</li>
+                <li>Data Analysis and Interpretation</li>
 
                 <li>Data Visualization</li>
 
                 <li>Tableau</li>
 
+                <li>Reporting and Performance Monitoring</li>
+
             </ul>
 
         </div>
 
+        <!-- INFORMATION SYSTEMS -->
 
         <div class="skill-box">
 
@@ -247,26 +391,29 @@
 
             <ul>
 
-                <li>Information Systems</li>
+                <li>Computer Information Systems</li>
 
-                <li>Microsoft Office</li>
+                <li>Microsoft Office Applications</li>
 
-                <li>Electronic Health Records</li>
+                <li>Electronic Health Records (EHR)</li>
 
-                <li>Healthcare Information Systems</li>
-
-                <li>Data Organization</li>
+                <li>Healthcare Information Management</li>
 
                 <li>Digital Documentation</li>
+
+                <li>Information Organization</li>
+
+                <li>Information Quality and Accuracy</li>
 
             </ul>
 
         </div>
 
+        <!-- RECORDS MANAGEMENT -->
 
         <div class="skill-box">
 
-            <h2>Records & Administration</h2>
+            <h2>Records & Documentation</h2>
 
             <ul>
 
@@ -276,16 +423,19 @@
 
                 <li>Document Processing</li>
 
+                <li>Document Scanning</li>
+
                 <li>Data Verification</li>
 
                 <li>File Organization</li>
 
-                <li>Administrative Support</li>
+                <li>Administrative Documentation</li>
 
             </ul>
 
         </div>
 
+        <!-- PROJECT AND OPERATIONS -->
 
         <div class="skill-box">
 
@@ -295,53 +445,81 @@
 
                 <li>Project Coordination</li>
 
-                <li>Meeting Coordination</li>
+                <li>Operational Planning</li>
 
-                <li>Workshop Coordination</li>
+                <li>Meeting and Workshop Coordination</li>
 
                 <li>Procurement Coordination</li>
 
-                <li>Operational Planning</li>
-
                 <li>Stakeholder Coordination</li>
+
+                <li>Project Documentation and Reporting</li>
+
+                <li>Process Improvement</li>
 
             </ul>
 
         </div>
 
+    </div>
+
+    <!-- CURRENTLY DEVELOPING -->
+
+    <div class="developing">
+
+        <h2>Currently Developing</h2>
+
+        <p>
+            I am continuing to strengthen my technical
+            capabilities through training, practical exercises,
+            and portfolio projects in the following areas:
+        </p>
+
+        <ul>
+
+            <li>SQL and Database Management</li>
+
+            <li>Advanced Tableau and Data Visualization</li>
+
+            <li>Healthcare Data Analytics</li>
+
+            <li>Electronic Health Records and EHR Workflows</li>
+
+            <li>Healthcare Information Management</li>
+
+        </ul>
 
     </div>
 
+    <!-- NAVIGATION BUTTONS -->
 
-    <div class="skill-box developing">
+    <div class="buttons">
 
-        <h3>Currently Developing</h3>
+        <a href="education.html" class="btn btn-primary">
+            View My Education
+        </a>
 
-        <p>
-            SQL, Tableau, healthcare data analytics, electronic health
-            records, and healthcare information management.
-        </p>
-
-        <p>
-            These skills are being strengthened through training,
-            practical exercises, and portfolio projects.
-        </p>
+        <a href="projects.html" class="btn btn-secondary">
+            Explore My Projects
+        </a>
 
     </div>
-
 
 </div>
 
+</main>
+
+<!-- FOOTER -->
 
 <footer>
 
     <p>
-        © 2026 Ephrem Belayneh | Data Analytics Portfolio
+        © 2026 Ephrem Belayneh | Professional Portfolio
     </p>
 
 </footer>
 
-
 </body>
 
 </html>
+
